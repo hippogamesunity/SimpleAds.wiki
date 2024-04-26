@@ -2,8 +2,8 @@
 
 Install ad network plugins, setup app keys and placement IDs. And then just show ads with 1 call. You don't need to learn SDK docs, initialize plugins, load and reload ads, subscribe to events an other boring things. The wrapper hides low-level things and provides unified high-level functions like showing ads. Moreover, it supports waterfalls based on **Remote Config** (optional), so you can ad priority at runtime based on eCPM data.
 
-### Features:
-* Supported networks: UnityAds, AdMob, IronSouce/LevelPlay, Vungle, YandexAds
+### Features
+* Supported networks: UnityAds (legacy), AdMob, IronSouce/LevelPlay, Vungle, YandexAds
 * Basic formats: Interstitial, Rewarded and Banner
 * AdManager, an unified wrapper for all ad networks
 * You can add new networks support by adding new adapters
@@ -11,14 +11,17 @@ Install ad network plugins, setup app keys and placement IDs. And then just show
 * Gathering **user consent** with Google User Messaging Platform (AdMob only)
 
 ### Setup steps
-1. Choose ad networks you want to use: UnityAds, AdMob, IronSource/LevelPlay, Vungle, YandexAds (at least one). Start from AdMob if you're new with ads.
-1. Visit ad provider websites and register, add your app, create ad placements. Get App Key and Placement IDs.
-1. Download and import official ad packages for Unity (for chosen networks).
-1. Add AdManger component to your scene and enable ad networks.
-1. Adapter components will be added next to AdManager. Setup App Key and Placement IDs for each adapter.
-1. Show ads with ShowInterstitial, ShowRewarded and ShowBanner.
-1. Enable [Custom Proguard File] to keep java libs if [Minimize] is enabled (proguard-user.txt included, just in case).
-1. Check device logs with <em>adb logcat</em> to make sure that everything is fine.
+1. Choose ad networks you want to use: UnityAds, AdMob, IronSource/LevelPlay, Vungle, YandexAds (at least one). Start from LevelPlay or AdMob if you're new with ads.
+2. Visit ad provider websites and register, add your app, create ad placements (rewarded, interstitial, banner). Get `App Key` and `Placement IDs`.
+3. Download and import official ad packages for Unity (for chosen networks).
+4. Add AdManger component to your scene and enable ad networks.
+5. Adapter components will be added next to AdManager. Setup App Key and Placement IDs for each adapter.
+6. Show ads with ShowInterstitial, ShowRewarded and ShowBanner.
+7. Enable [Custom Proguard File] to keep java libs if [Minimize] is enabled (proguard-user.txt included, just in case).
+8. Check device logs with <em>adb logcat</em> to make sure that everything is fine.
+
+### Recommended setup (simple)
+The most simple way to display ads in your app is to use `LevelPlay` with `UnityAds` mediation. Easy to register, setup and get payouts.
 
 ### Waterfall setup steps (optional)
 1. Import `Remote Config` from `Package Manager`.
@@ -32,6 +35,13 @@ Install ad network plugins, setup app keys and placement IDs. And then just show
 2. Enable mediation and choose ad networks (for example, AdColony or AppLovin).
 3. Setup apps and placements (find instructions in AdMob or LevelPlay docs).
 3. Install adapters for selected ad networks via AdMob or LevelPlay plugins for Unity.
+
+### Verified plugin versions
+* IronSouce/LevelPlay 8.00
+* UnityAds (Advertisement Legacy) 4.4.2
+* AdMob 8.7.0
+* Vungle ?
+* YandexAds 6.0.1
 
 <strong>Links</strong>:
 [UnityAds](https://unity.com/products/unity-ads)
