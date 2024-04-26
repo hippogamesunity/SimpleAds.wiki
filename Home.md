@@ -52,3 +52,4 @@ The most simple way to display ads in your app is to use `LevelPlay` with `Unity
 
 ### Support
 [Discord](https://discord.gg/4ht2AhW)
+[Bugs](https://github.com/hippogamesunity/SimpleAds/issues)
