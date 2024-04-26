@@ -11,7 +11,7 @@ Install ad network plugins, setup app keys and placement IDs. And then just show
 * Gathering **user consent** with Google User Messaging Platform (AdMob only)
 
 ### Setup steps
-1. Choose ad networks you want to use. Start from LevelPlay or AdMob if you're new with ads.
+1. Choose ad networks you want to use. Start from [LevelPlay](https://developers.is.com/ironsource-mobile/unity/unity-plugin/) or [AdMob](https://developers.google.com/admob/unity/quick-start) if you're new with ads.
 2. Visit ad provider websites and register, add your app, create ad placements (rewarded, interstitial, banner). Get `App Key` and `Placement IDs`.
 3. Download and import official ad packages for Unity (for chosen networks).
 4. Add AdManger component to your scene and enable ad networks.
