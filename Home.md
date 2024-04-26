@@ -7,7 +7,7 @@ Install ad network plugins, setup app keys and placement IDs. And then just show
 * Basic formats: `Interstitial`, `Rewarded` and `Banner`
 * AdManager, an unified wrapper for all ad networks
 * You can add new networks support by adding new adapters
-* Remote waterfalls using Remote Config (separate for each ad type)
+* Remote waterfalls using `Remote Config` (separate for each ad type)
 * Gathering **user consent** with Google User Messaging Platform (AdMob only)
 
 ### Setup steps
