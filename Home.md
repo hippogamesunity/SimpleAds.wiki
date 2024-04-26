@@ -3,8 +3,8 @@
 Install ad network plugins, setup app keys and placement IDs. And then just show ads with 1 call. You don't need to learn SDK docs, initialize plugins, load and reload ads, subscribe to events an other boring things. The wrapper hides low-level things and provides unified high-level functions like showing ads. Moreover, it supports waterfalls based on **Remote Config** (optional), so you can ad priority at runtime based on eCPM data.
 
 ### Features
-* Supported networks: UnityAds (Advertisement Legacy), AdMob, IronSouce/LevelPlay, Vungle, YandexAds
-* Basic formats: Interstitial, Rewarded and Banner
+* Supported networks: `IronSouce/LevelPlay`, `UnityAds (Advertisement Legacy)`, `AdMob`, `Vungle`, `YandexAds`
+* Basic formats: `Interstitial`, `Rewarded` and `Banner`
 * AdManager, an unified wrapper for all ad networks
 * You can add new networks support by adding new adapters
 * Remote waterfalls using Remote Config (separate for each ad type)
