@@ -45,9 +45,9 @@ The most simple way to display ads in your app is to use `LevelPlay` with `Unity
 * YandexAds 6.0.1
 
 <strong>Links</strong>:
-* [UnityAds](https://unity.com/products/unity-ads)
+* [IronSource/LevelPlay](https://developers.is.com/ironsource-mobile/unity/unity-plugin/)
+* [UnityAds (Advertisement Legacy)](https://unity.com/products/unity-ads)
 * [AdMob](https://admob.google.com/)
-* [IronSource](https://www.is.com/)
 * [Vungle](https://app.vungle.com/)
 * [YandexAds](https://ads.yandex.com/monetization/)
 
