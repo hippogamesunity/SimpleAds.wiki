@@ -14,11 +14,12 @@ Install ad network plugins, setup app keys and placement IDs. And then just show
 1. Choose ad networks you want to use. Start from [LevelPlay](https://developers.is.com/ironsource-mobile/unity/unity-plugin/) or [AdMob](https://developers.google.com/admob/unity/quick-start) if you're new with ads.
 2. Visit ad provider websites and register, add your app, create ad placements (rewarded, interstitial, banner). Get `App Key` and `Placement IDs`.
 3. Download and import official ad packages for Unity (for chosen networks).
-4. Add AdManger component to your scene and enable ad networks.
-5. Adapter components will be added next to AdManager. Setup App Key and Placement IDs for each adapter.
-6. Show ads with ShowInterstitial, ShowRewarded and ShowBanner.
-7. Enable [Custom Proguard File] to keep java libs if [Minimize] is enabled (proguard-user.txt included, just in case).
-8. Check device logs with <em>adb logcat</em> to make sure that everything is fine.
+4. Add `AdManger` component to your scene and enable ad networks.
+5. Adapter components will be added next to `AdManager`. Setup App Key and Placement IDs for each adapter.
+6. Check if ad availability with `AdManager.Instance.IsReadyInterstitial`, `IsReadyRewarded` and `IsReadyBanner`.
+7. Show ads with `AdManager.Instance.ShowInterstitial`, `ShowRewarded` and `ShowBanner`.
+8. If `Managed Stripping Level` and `Minify` are used in `Player Settings`, enable `Custom Proguard File` option to keep java libs (proguard-user.txt included, just in case).
+9. Check device logs with `adb logcat` to make sure that everything works fine.
 
 ### Recommended setup (simple)
 The most simple way to display ads in your app is to use `LevelPlay` with `UnityAds` mediation. Easy to register, setup and get payouts.
