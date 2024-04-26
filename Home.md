@@ -37,7 +37,7 @@ The most simple way to display ads in your app is to use `LevelPlay` with `Unity
 3. Install adapters for selected ad networks via AdMob or LevelPlay plugins for Unity.
 
 ### Verified plugin versions
-* IronSouce/LevelPlay 8.00
+* IronSouce/LevelPlay 8.0.0
 * UnityAds (Advertisement Legacy) 4.4.2
 * AdMob 8.7.0
 * Vungle ?
